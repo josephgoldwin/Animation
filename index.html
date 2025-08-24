@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Input</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+   
+   h2 {
+      position: relative;
+      display: inline-block;
+      padding: 10px 20px;
+   }
+
+   
+   h2::before {
+      content: "";   
+      position: absolute;
+      left: -100px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 100px;
+      height: 50px;
+      background-image: url("img/name.webp");
+      background-size: cover;
+      background-repeat: no-repeat;
+      border-radius: 50%;
+   }
+
+  
+   h2::after {
+      content: " JOSEPH GOLDWIN"; 
+      color: white;
+      background-color: green;
+      padding: 5px 10px;
+      margin-left: 10px;
+      border-radius: 5px;
+   }
+  </style>
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Animation</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">before_after</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="focus.html">focus</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="loader_animation.html">loader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="card_hover.html">card_hover</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="card_loader.html">card_loader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="progressbar.html">progress_bar</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <h1 class="text-center my-5">Before and After</h1>
+  <div class="container text-center">
+      <h2>MY NAME IS</h2>
+  </div>
+</body>
+</html>
